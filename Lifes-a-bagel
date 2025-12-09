@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Life’s a Bagel</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background: url("https://images.unsplash.com/photo-1608198093002-dea8b23fef7a") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #c97b41;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      color: #c97b41;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-item {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      background-color: #c97b41;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Life’s a Bagel</h1>
+    <p>Fresh Bagels. Better Days.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      At <strong>Life’s a Bagel</strong>, we bake fresh bagels every morning using
+      classic techniques and simple ingredients. Whether you need a quick
+      breakfast or a cozy start to your day, we’re here to make mornings better.
+    </p>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">🥯 Plain Bagel</div>
+      <div class="menu-item">🥯 Everything Bagel</div>
+      <div class="menu-item">🥯 Sesame Bagel</div>
+      <div class="menu-item">🥯 Cinnamon Raisin</div>
+      <div class="menu-item">🧀 Cream Cheese Varieties</div>
+      <div class="menu-item">☕ Fresh Coffee & Tea</div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <h2>Hours</h2>
+    <p>
+      <strong>Mon – Fri:</strong> 6:00 AM – 2:00 PM<br />
+      <strong>Sat – Sun:</strong> 7:00 AM – 1:00 PM
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      📍 123 Bagel Lane, Your Town, USA<br />
+      📞 (555) 123-4567<br />
+      📧 hello@lifesabagel.com
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Life’s a Bagel — Life’s better with a bagel 🥯</p>
+  </footer>
+
+</body>
+</html>
